@@ -45,6 +45,8 @@ exclude:
   - vendor/
   - __pycache__/
   - naver_draft.py
+  - naver_schedule.py
+  - prebuild_kit_images.py
   - naver_state.json
   - naver_drafts.json
   - naver_images/

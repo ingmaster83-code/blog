@@ -20,3 +20,9 @@ naver_drafts.json
 naver_images/
 naver_logs/
 naver_state.json
+prebuild_kit_images.py
+naver_schedule.py
+naver_accounts.json
+naver_rewrites/
+naver_state_*.json
+.naver_profile_*/
